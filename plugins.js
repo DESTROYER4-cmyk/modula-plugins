@@ -63,7 +63,7 @@ const PLUGINS_DATA = [
       dependencies: "Python 3.9+ et pywin32 uniquement pour la compilation automatique build_xlam.py"
     },
     // Une fois compilé sous Windows avec build_xlam.py, remplacez par : "resources/downloads/Modula-Metre-BTP.xlam"
-    downloadUrl: "https://github.com/DESTROYER4-cmyk/modula-plugins/tree/main/plugins-source/modula-metre-btp",
+    downloadUrl: "resources/downloads/Modula-Metre-BTP.xlam",
     downloadFilename: "Modula-Metre-BTP.xlam"
   },
   {
