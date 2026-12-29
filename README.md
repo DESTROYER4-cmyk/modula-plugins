@@ -10,7 +10,11 @@ modula-plugins/
 ├── styles.css       # Design system (Mode Sombre par défaut + Mode Clair)
 ├── plugins.js       # Données du catalogue (à modifier pour ajouter/éditer vos plugins)
 ├── app.js           # Recherche temps réel, filtres, modale, téléchargement, formulaire
-└── assets/          # Images d'aperçu des plugins (format 16:9)
+├── assets/              # Images d'aperçu des plugins (format 16:9)
+├── plugins-source/
+│   └── modula-metre-btp/  # Source VBA (.bas), script build_xlam.py et guide d'installation
+└── resources/
+    └── downloads/         # Dossier cible des binaires compilés (.xlam)
 ```
 
 ## Modifier ou ajouter un plugin

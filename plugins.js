@@ -22,6 +22,7 @@ const SITE_CONFIG = {
 
 const FILTER_OPTIONS = [
   { id: "all", label: "Tous", type: "all" },
+  { id: "Génie Civil / BTP", label: "Génie Civil / BTP", type: "category" },
   { id: "Productivité", label: "Productivité", type: "category" },
   { id: "Design / 3D", label: "Design / 3D", type: "category" },
   { id: "Utilitaires", label: "Utilitaires", type: "category" },
@@ -30,6 +31,41 @@ const FILTER_OPTIONS = [
 ];
 
 const PLUGINS_DATA = [
+  {
+    id: "modula-metre-btp",
+    name: "Modula Métré BTP",
+    tagline: "Avant-métré chaîné HO/DO/AXE en 6 onglets Excel & 5 UDF métier",
+    category: "Génie Civil / BTP",
+    pricing: "Gratuit",
+    isPro: false,
+    version: "v1.0",
+    updatedAt: "Décembre 2026",
+    fileSize: "62 Ko (source VBA)",
+    downloads: "Nouveau",
+    compatibility: "Microsoft Excel 2016–365 (.xlam / VBA)",
+    image: "assets/metre-btp.jpg",
+    imageAlt: "Aperçu Modula Métré BTP illustrant un plan d'élévation structurelle et un tableau de quantités Excel",
+    shortDescription:
+      "Complément Excel complet pour l'avant-métré BTP : calcul du linéaire général HO/DO/AXE, 6 onglets chaînés automatiquement (linéaires, infrastructure, superstructure, aciers, synthèse, DQE FCFA) et 5 formules personnalisées.",
+    fullDescription:
+      "Modula Métré BTP v1.0 transforme Microsoft Excel en véritable station d'avant-métré chaîné conforme à la chronologie BTP (Grand I à Grand V.2). Saisissez une seule fois vos paramètres et votre périmètre en Hors-Œuvre (HO), Dans-Œuvre (DO) ou à l'Axe (AXE) dans 1_Lineaires : la macro Generer_Classeur_Metre_BTP génère et relie automatiquement les terrassements, fondations, murs de soubassement, longrines, dallage, élévation, linteaux, poutres, dalle pleine, escalier, bordereau des aciers HA6–HA25, bon de commande matériaux et Devis Quantitatif et Estimatif (DQE) prêt pour vos prix unitaires en FCFA.",
+    features: [
+      "5 fonctions Excel (UDF) : LONGUEUR_DEVELOPPEE, NB_PARPAINGS, DOSAGE_BETON, MORTIER_HOURDAGE et POIDS_ACIER",
+      "Onglet maître 1_Lineaires : choix HO / DO / AXE + nb angles et déduction automatique des nœuds (L_fouille, L_sem, L_fond, L_longrine, L_élév)",
+      "Chaînage intégral 2_Infrastructure (terrassements, semelles, soubassement, longrines, remblais, évacuation ×1,25, dallage) & 3_Superstructure",
+      "Bordereau 4_Aciers complet de HA6 à HA25 avec totaux par diamètre (kg, tonnes et nombre de barres de 12 m)",
+      "Bon de commande global 5_Synthese_Materiaux et devis 6_DQE_FCFA prêt pour vos Prix Unitaires en FCFA (+ TVA 18 % modifiable)"
+    ],
+    requirements: {
+      os: "Windows 10 / 11 (compilation .xlam via build_xlam.py) ou macOS (import manuel .bas)",
+      host: "Microsoft Excel 2016, 2019, 2021 ou Microsoft 365",
+      memory: "Empreinte négligeable (< 10 Mo)",
+      dependencies: "Python 3.9+ et pywin32 uniquement pour la compilation automatique build_xlam.py"
+    },
+    // Une fois compilé sous Windows avec build_xlam.py, remplacez par : "resources/downloads/Modula-Metre-BTP.xlam"
+    downloadUrl: "https://github.com/DESTROYER4-cmyk/modula-plugins/tree/main/plugins-source/modula-metre-btp",
+    downloadFilename: "Modula-Metre-BTP.xlam"
+  },
   {
     id: "chronoflow",
     name: "ChronoFlow",

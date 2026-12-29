@@ -209,9 +209,11 @@
 
   function renderFilters() {
     els.filterBar.innerHTML = "";
-    FILTER_OPTIONS.forEach((filter, idx) => {
+    let dividerInserted = false;
+    FILTER_OPTIONS.forEach((filter) => {
       // Séparateur visuel discret entre catégories et filtre tarifaire (Gratuit / Pro)
-      if (idx === 4) {
+      if (!dividerInserted && filter.type === "pricing") {
+        dividerInserted = true;
         const divider = document.createElement("span");
         divider.className = "filter-divider";
         divider.setAttribute("aria-hidden", "true");
