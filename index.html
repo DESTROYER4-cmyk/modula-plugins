@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modula — Catalogue de plugins &amp; extensions sur mesure</title>
+  <meta name="description" content="Découvrez et téléchargez des plugins modernes et performants pour booster votre productivité, vos créations 3D et vos workflows techniques.">
+  <meta name="theme-color" content="#070B14">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='28' y2='28' gradientUnits='userSpaceOnUse'%3E%3Cstop stop-color='%233B82F6'/%3E%3Cstop offset='1' stop-color='%238B5CF6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='28' height='28' rx='7' fill='url(%23g)'/%3E%3Cpath d='M8.5 19V9.5L14 14.5L19.5 9.5V19' fill='none' stroke='%23fff' stroke-width='2.3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+  <!-- Polices Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Arrière-plan d'ambiance subtil -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb ambient-orb-blue"></div>
+    <div class="ambient-orb ambient-orb-violet"></div>
+  </div>
+
+  <!-- En-tête (Navbar) -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#accueil" class="brand" aria-label="Modula — Retour à l'accueil">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="24" height="24" rx="7" fill="url(#brand-grad)" />
+            <path d="M9 19V9.5L14 14.5L19 9.5V19" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+            <defs>
+              <linearGradient id="brand-grad" x1="2" y1="2" x2="26" y2="26" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#3B82F6" />
+                <stop offset="1" stop-color="#8B5CF6" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-name">Modula<span class="brand-dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Navigation principale">
+        <a href="#accueil" class="nav-link active">Accueil</a>
+        <a href="#plugins" class="nav-link">Plugins</a>
+        <a href="#a-propos" class="nav-link">À propos</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-label="Basculer entre le mode sombre et le mode clair"
+          title="Changer de thème"
+        >
+          <span class="theme-icon theme-icon-sun" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+          </span>
+          <span class="theme-icon theme-icon-moon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+          </span>
+          <span class="theme-label" id="theme-label">Clair</span>
+        </button>
+
+        <button
+          type="button"
+          id="mobile-menu-toggle"
+          class="mobile-menu-toggle"
+          aria-expanded="false"
+          aria-controls="nav-links"
+          aria-label="Ouvrir le menu de navigation"
+        >
+          <svg class="menu-icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+          <svg class="menu-icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section Héro -->
+    <section id="accueil" class="hero">
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Des plugins sur mesure conçus pour accélérer votre flux de création.
+          </h1>
+          <p class="hero-subtitle">
+            Extensions légères, fiables et prêtes à l'emploi pour le développement, le design 3D et l'automatisation quotidienne — pensées pour s'intégrer naturellement à vos outils favoris.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#plugins" class="btn btn-primary" id="hero-explore-btn">
+              <span>Explorer les plugins</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14M5 12l7 7 7-7"></path>
+              </svg>
+            </a>
+            <a href="#sur-mesure" class="btn btn-ghost">
+              Demander un développement
+            </a>
+          </div>
+          <div class="hero-metrics" aria-label="Statistiques clés du catalogue">
+            <div class="hero-metric">
+              <strong id="stat-plugins-count">6</strong>
+              <span>Extensions disponibles</span>
+            </div>
+            <div class="hero-metric-divider" aria-hidden="true"></div>
+            <div class="hero-metric">
+              <strong>69 k+</strong>
+              <span>Téléchargements</span>
+            </div>
+            <div class="hero-metric-divider" aria-hidden="true"></div>
+            <div class="hero-metric">
+              <strong>100 %</strong>
+              <span>Local &amp; sans télémétrie</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-showcase-card hero-showcase-main">
+            <img src="assets/chronoflow.jpg" alt="" loading="eager">
+            <div class="hero-showcase-caption">
+              <span class="mini-badge">Productivité</span>
+              <strong>ChronoFlow v2.4.0</strong>
+            </div>
+          </div>
+          <div class="hero-showcase-card hero-showcase-secondary">
+            <img src="assets/meshcraft.jpg" alt="" loading="eager">
+            <div class="hero-showcase-caption">
+              <span class="mini-badge mini-badge-violet">Design / 3D</span>
+              <strong>MeshCraft Studio</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalogue de plugins interactif -->
+    <section id="plugins" class="section catalog-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">Catalogue interactif</p>
+            <h2 class="section-title">Explorez nos extensions</h2>
+            <p class="section-subtitle">
+              Recherchez par nom ou fonction, filtrez par discipline et téléchargez en un clic.
+            </p>
+          </div>
+          <div class="catalog-counter" id="catalog-counter" aria-live="polite">
+            6 plugins affichés
+          </div>
+        </div>
+
+        <!-- Barre de recherche & filtres -->
+        <div class="catalog-toolbar">
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input
+              type="search"
+              id="plugin-search"
+              class="search-input"
+              placeholder="Rechercher un plugin (ex : 3D, audit, focus, CSS...)"
+              aria-label="Rechercher un plugin"
+              autocomplete="off"
+            >
+            <button type="button" id="search-clear" class="search-clear" aria-label="Effacer la recherche" hidden>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <path d="M18 6L6 18M6 6l12 12"></path>
+              </svg>
+            </button>
+          </div>
+
+          <div class="filter-bar" id="filter-bar" role="tablist" aria-label="Filtrer les plugins par catégorie ou tarif">
+            <!-- Injecté dynamiquement depuis FILTER_OPTIONS dans plugins.js -->
+          </div>
+        </div>
+
+        <!-- Grille des plugins -->
+        <div class="plugins-grid" id="plugins-grid">
+          <!-- Injecté dynamiquement depuis PLUGINS_DATA dans plugins.js -->
+        </div>
+
+        <!-- État vide lorsqu'aucun plugin ne correspond -->
+        <div class="empty-state" id="empty-state" hidden>
+          <div class="empty-state-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+              <path d="M8 11h6"></path>
+            </svg>
+          </div>
+          <h3>Aucun plugin ne correspond à votre recherche</h3>
+          <p>Essayez un autre mot-clé ou réinitialisez les filtres pour parcourir tout le catalogue.</p>
+          <button type="button" class="btn btn-secondary" id="reset-filters-btn">
+            Réinitialiser les filtres
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Bientôt disponible / Sur mesure -->
+    <section id="sur-mesure" class="section custom-section">
+      <div class="container">
+        <div class="custom-banner">
+          <div class="custom-banner-content">
+            <p class="section-eyebrow">Édition Pro &amp; Sur mesure</p>
+            <h2 class="section-title">Des plugins exclusifs arrivent très bientôt.</h2>
+            <p class="custom-banner-text">
+              Une gamme de plugins avancés dédiés aux équipes créatives et techniques est en préparation : licence perpétuelle, support prioritaire et mises à jour continues. Vous avez un besoin précis qui n'existe pas encore ? Je conçois aussi des extensions sur mesure adaptées à votre workflow interne.
+            </p>
+            <div class="custom-banner-actions">
+              <button type="button" class="btn btn-primary" id="request-custom-btn">
+                <span>Demander un plugin personnalisé</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7"></path>
+                </svg>
+              </button>
+              <button type="button" class="btn btn-secondary" id="notify-pro-btn">
+                Être averti des sorties Pro
+              </button>
+            </div>
+          </div>
+
+          <div class="roadmap-panel" aria-label="Prochaines sorties prévues">
+            <div class="roadmap-header">
+              <span>Feuille de route 2027</span>
+              <span class="roadmap-tag">En développement</span>
+            </div>
+            <div class="roadmap-list" id="roadmap-list">
+              <!-- Injecté dynamiquement depuis UPCOMING_ROADMAP dans plugins.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="a-propos" class="section about-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">À propos</p>
+            <h2 class="section-title">Ingénierie propre, pensée pour durer</h2>
+            <p class="section-subtitle">
+              Chaque extension Modula est développée indépendamment avec une attention particulière portée à la légèreté, la lisibilité du code et le respect de votre vie privée.
+            </p>
+          </div>
+        </div>
+
+        <div class="principles-grid">
+          <article class="principle-card">
+            <div class="principle-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"></path>
+              </svg>
+            </div>
+            <h3>Rapide et léger</h3>
+            <p>Temps de démarrage quasi nul et empreinte mémoire maîtrisée pour ne jamais ralentir votre éditeur ni votre viewport 3D.</p>
+          </article>
+
+          <article class="principle-card">
+            <div class="principle-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+            </div>
+            <h3>Confidentialité locale</h3>
+            <p>Vos fichiers, raccourcis et métriques restent sur votre machine. Zéro traceur publicitaire, zéro télémétrie intrusive.</p>
+          </article>
+
+          <article class="principle-card">
+            <div class="principle-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m18 16 4-4-4-4"></path>
+                <path d="m6 8-4 4 4 4"></path>
+                <path d="m14.5 4-5 16"></path>
+              </svg>
+            </div>
+            <h3>Architecture modulaire</h3>
+            <p>Une structure simple à maintenir et documentée. Ajoutez facilement vos propres extensions dans le fichier <code>plugins.js</code>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Contact / Support -->
+    <section id="contact" class="section contact-section">
+      <div class="container contact-layout">
+        <div class="contact-info">
+          <p class="section-eyebrow">Contact &amp; Support</p>
+          <h2 class="section-title">Une question, un bug ou un projet sur mesure ?</h2>
+          <p class="section-subtitle">
+            Utilisez ce formulaire pour obtenir de l'aide rapide sur un plugin, signaler une anomalie ou décrire l'extension que vous aimeriez faire développer.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-meta-item">
+              <span class="contact-meta-label">Support direct</span>
+              <a href="mailto:contact@modula-plugins.fr" id="contact-email-link" class="contact-meta-value">contact@modula-plugins.fr</a>
+            </div>
+            <div class="contact-meta-item">
+              <span class="contact-meta-label">Délai moyen de réponse</span>
+              <span class="contact-meta-value">Sous 24 à 48 heures ouvrées</span>
+            </div>
+            <div class="contact-meta-item">
+              <span class="contact-meta-label">Sujets pris en charge</span>
+              <span class="contact-meta-value">Bugs, compatibilité, licences Pro et créations sur mesure</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper">
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Nom complet</label>
+                <input type="text" id="contact-name" name="name" placeholder="Ex : Camille Laurent" required>
+                <span class="field-error" id="error-name" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Adresse e-mail</label>
+                <input type="email" id="contact-email" name="email" placeholder="camille@exemple.fr" required>
+                <span class="field-error" id="error-email" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-row form-row-subject">
+              <div class="form-group">
+                <label for="contact-subject">Type de demande</label>
+                <select id="contact-subject" name="subject" required>
+                  <option value="bug">Signaler un bug</option>
+                  <option value="question" selected>Poser une question</option>
+                  <option value="custom">Demande de plugin sur mesure</option>
+                  <option value="pro">Accès anticipé Bientôt Pro</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="contact-plugin">Plugin concerné <span class="label-optional">(optionnel)</span></label>
+                <select id="contact-plugin" name="plugin">
+                  <option value="">Aucun en particulier</option>
+                  <!-- Options injectées dynamiquement depuis PLUGINS_DATA -->
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Décrivez votre besoin, le contexte technique ou les étapes pour reproduire le bug..." required></textarea>
+              <span class="field-error" id="error-message" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="contact-submit-btn">
+              <span>Envoyer le message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m22 2-7 20-4-9-9-4Z"></path>
+                <path d="M22 2 11 13"></path>
+              </svg>
+            </button>
+
+            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">Modula<span class="brand-dot">.</span></span>
+        <p>Catalogue de plugins &amp; extensions logicielles sur mesure.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#accueil">Accueil</a>
+        <a href="#plugins">Plugins</a>
+        <a href="#sur-mesure">Sur mesure</a>
+        <a href="#a-propos">À propos</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-copy">
+        © <span id="footer-year">2026</span> Modula. Tous droits réservés.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fenêtre modale de détails d'un plugin -->
+  <div class="modal-backdrop" id="plugin-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog" role="document">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Fermer la fenêtre de détails">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+
+      <div class="modal-media">
+        <img id="modal-image" src="" alt="">
+        <div class="modal-media-overlay">
+          <span class="badge" id="modal-price-badge">Gratuit</span>
+          <span class="version-pill" id="modal-version">v1.0</span>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-header">
+          <div class="modal-meta-top">
+            <span class="category-label" id="modal-category">Productivité</span>
+            <span class="meta-separator" aria-hidden="true">•</span>
+            <span class="meta-text" id="modal-updated">Décembre 2026</span>
+            <span class="meta-separator" aria-hidden="true">•</span>
+            <span class="meta-text" id="modal-filesize">1,8 Mo</span>
+          </div>
+          <h2 id="modal-title" class="modal-title">Nom du plugin</h2>
+          <p id="modal-tagline" class="modal-tagline"></p>
+        </div>
+
+        <p id="modal-description" class="modal-description"></p>
+
+        <div class="modal-columns">
+          <div class="modal-block">
+            <h3 class="modal-section-title">Fonctionnalités principales</h3>
+            <ul id="modal-features" class="feature-list"></ul>
+          </div>
+
+          <div class="modal-block">
+            <h3 class="modal-section-title">Prérequis techniques</h3>
+            <dl id="modal-requirements" class="requirements-list"></dl>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <div class="modal-footer-info">
+          <span class="modal-compat-label">Compatibilité :</span>
+          <span id="modal-compatibility" class="modal-compat-value"></span>
+        </div>
+        <div class="modal-footer-actions">
+          <button type="button" class="btn btn-secondary" id="modal-support-btn">
+            Signaler / Question
+          </button>
+          <button type="button" class="btn btn-primary" id="modal-download-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span id="modal-download-label">Télécharger maintenant</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Notification Toast -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Données puis logique (sans module ES pour fonctionner aussi en ouverture locale file://) -->
+  <script src="plugins.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
