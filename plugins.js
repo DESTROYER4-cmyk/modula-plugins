@@ -40,15 +40,15 @@ const PLUGINS_DATA = [
     isPro: false,
     version: "v1.0",
     updatedAt: "Décembre 2026",
-    fileSize: "62 Ko (source VBA)",
+    fileSize: "93 Ko (source VBA)",
     downloads: "Nouveau",
-    compatibility: "Microsoft Excel 2016–365 (.xlam / VBA)",
+    compatibility: "Microsoft Excel 2010–365 (.xlam / VBA)",
     image: "assets/metre-btp.jpg",
     imageAlt: "Aperçu Modula Métré BTP illustrant un plan d'élévation structurelle et un tableau de quantités Excel",
     shortDescription:
       "Complément Excel complet pour l'avant-métré BTP : calcul du linéaire général HO/DO/AXE, 6 onglets chaînés automatiquement (linéaires, infrastructure, superstructure, aciers, synthèse, DQE FCFA) et 5 formules personnalisées.",
     fullDescription:
-      "Modula Métré BTP v1.0 transforme Microsoft Excel en véritable station d'avant-métré chaîné conforme à la chronologie BTP (Grand I à Grand V.2). Saisissez une seule fois vos paramètres et votre périmètre en Hors-Œuvre (HO), Dans-Œuvre (DO) ou à l'Axe (AXE) dans 1_Lineaires : la macro Generer_Classeur_Metre_BTP génère et relie automatiquement les terrassements, fondations, murs de soubassement, longrines, dallage, élévation, linteaux, poutres, dalle pleine, escalier, bordereau des aciers HA6–HA25, bon de commande matériaux et Devis Quantitatif et Estimatif (DQE) prêt pour vos prix unitaires en FCFA.",
+      "Modula Métré BTP v1.0 transforme Microsoft Excel en véritable station d'avant-métré chaîné conforme à la chronologie BTP (Grand I à Grand V.2). Saisissez une seule fois vos paramètres et votre périmètre en Hors-Œuvre (HO), Dans-Œuvre (DO) ou à l'Axe (AXE) dans 1_Lineaires : la macro Generer_Classeur_Metre_BTP (ainsi que 6 sous-macros individuelles accessibles via Alt + F8) génère et relie automatiquement les terrassements, fondations, murs de soubassement, longrines, dallage, élévation, linteaux, poutres, dalle pleine, escalier, bordereau des aciers HA6–HA25, bon de commande matériaux et Devis Quantitatif et Estimatif (DQE) prêt pour vos prix unitaires en FCFA.",
     features: [
       "5 fonctions Excel (UDF) : LONGUEUR_DEVELOPPEE, NB_PARPAINGS, DOSAGE_BETON, MORTIER_HOURDAGE et POIDS_ACIER",
       "Onglet maître 1_Lineaires : choix HO / DO / AXE + nb angles et déduction automatique des nœuds (L_fouille, L_sem, L_fond, L_longrine, L_élév)",
@@ -57,8 +57,8 @@ const PLUGINS_DATA = [
       "Bon de commande global 5_Synthese_Materiaux et devis 6_DQE_FCFA prêt pour vos Prix Unitaires en FCFA (+ TVA 18 % modifiable)"
     ],
     requirements: {
-      os: "Windows 10 / 11 (compilation .xlam via build_xlam.py) ou macOS (import manuel .bas)",
-      host: "Microsoft Excel 2016, 2019, 2021 ou Microsoft 365",
+      os: "Windows 10 / 11 (compilation .xlam ANSI cp1252 via build_xlam.py) ou macOS (import manuel .bas)",
+      host: "Microsoft Excel 2010, 2013, 2016, 2019, 2021 ou Microsoft 365",
       memory: "Empreinte négligeable (< 10 Mo)",
       dependencies: "Python 3.9+ et pywin32 uniquement pour la compilation automatique build_xlam.py"
     },
