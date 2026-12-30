@@ -1,5 +1,5 @@
 (function () {
-  const SB_URL = "https://supabase.co";
+  const SB_URL = "https://" + "rsblrpruzwddwluabbgy" + ".supabase.co";
   const SB_KEY = "sb_publishable_BRktN6TAK_Igz1_cjuzTSg_mlJj8SZ6";
   let sb = null;
 
