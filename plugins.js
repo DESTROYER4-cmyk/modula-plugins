@@ -63,8 +63,8 @@ const PLUGINS_DATA = [
       dependencies: "Python 3.9+ et pywin32 uniquement pour la compilation automatique build_xlam.py"
     },
     // Une fois compilé sous Windows avec build_xlam.py, remplacez par : "resources/downloads/Modula-Metre-BTP.xlam"
-    downloadUrl: "resources/downloads/Modula-Metre-BTP.xlam",
-    downloadFilename: "Modula-Metre-BTP.xlam"
+    downloadUrl: "Ressources/Téléchargements/Modula_Metre_BTP_v2.xlsm",
+    downloadFilename: "Modula_Metre_BTP_v2.xlsm"
   },
   {
     id: "chronoflow",
@@ -73,7 +73,7 @@ const PLUGINS_DATA = [
     category: "Productivité",
     pricing: "Gratuit",
     isPro: false,
-    version: "v2.4.0",
+    version: "v2.0.1",
     updatedAt: "Décembre 2026",
     fileSize: "1,8 Mo",
     downloads: "14,2 k",
